@@ -1,0 +1,16 @@
+sample,true,predicted,confidence,correct
+1,dos,normal,46.1884050589933,False
+2,normal,normal,42.26335113088774,True
+3,dos,normal,47.888888888888886,False
+4,normal,normal,47.155510551387884,True
+5,dos,normal,45.758101848986804,False
+6,probe,normal,50.2336619204089,False
+7,probe,normal,48.361042378409465,False
+8,normal,normal,54.386345342734785,True
+9,dos,normal,50.5768503079215,False
+10,u2r,normal,36.167180003810245,False
+11,probe,normal,58.86502656082849,False
+12,r2l,normal,47.65714285714286,False
+13,normal,normal,45.60853097766713,True
+14,normal,normal,48.31367067714894,True
+15,normal,normal,52.50410793169111,True
